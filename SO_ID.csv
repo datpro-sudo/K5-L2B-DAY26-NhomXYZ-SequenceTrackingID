@@ -1,20 +1,26 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 1,Car,Xe hatchback đỗ sát vỉa hè trái gần nhất,0,13,1
-2,Car,Xe con tối màu gần cây thứ hai bên trái,0,15,1
-3,Car,Xe con đen đỗ sau xe thứ hai bên trái,0,15,1
+2,Car,Xe con tối màu gần cây thứ hai bên trái,0,19,1
+3,Car,Xe con đen đỗ sau xe thứ hai bên trái (frame 17–20 bị van che hẳn: occluded),0,24,1
 4,Car,Xe con đỗ bên trái ở x khoảng 36.4 m,0,12,1
 5,Cyclist,Người đạp xe đi ngược chiều bên trái,0,13,1
-6,Pedestrian,Người áo tối phía ngoài trên vỉa hè trái,0,15,1
-7,Pedestrian,Người áo xám đi cạnh trên vỉa hè trái,0,15,1
-8,Pedestrian,Người áo xanh đậm trong cụm xa bên phải,0,15,1
-9,Pedestrian,Người áo kẻ sọc trong cụm xa bên phải,0,15,1
-10,Pedestrian,Người áo xanh sáng trong cụm xa bên phải,0,15,1
+6,Pedestrian,Người áo tối phía ngoài trên vỉa hè trái,0,17,1
+7,Pedestrian,Người áo xám đi cạnh trên vỉa hè trái,0,17,1
+8,Pedestrian,Người áo xanh đậm trong cụm xa bên phải,0,24,1
+9,Pedestrian,Người áo kẻ sọc trong cụm xa bên phải,0,24,1
+10,Pedestrian,Người áo xanh sáng trong cụm xa bên phải,0,24,1
 11,Pedestrian,Người áo xanh nhạt đi đầu cụm gần bên phải,0,12,1
 12,Pedestrian,Người áo đen đi ngay sau người dẫn đầu cụm gần,0,9,1
 13,Pedestrian,Người tóc dài áo tối ở giữa cụm gần,0,8,1
 14,Pedestrian,Người áo xám có túi trong cụm gần,0,6,1
 15,Pedestrian,Người áo sẫm bị cắt ở mép phải tại frame 4,0,5,1
-16,Pedestrian,Người áo trắng ở nền xa gần cột bên phải,0,15,1
-17,Van,Xe van xanh chạy ngược chiều,1,15,1
-18,Car,Xe con đỗ xa bên trái ở x khoảng 39.9 m,1,9,1
-19,Pedestrian,Người đi bộ xuất hiện mới ở vỉa hè xa bên phải (x khoảng 50.2 m),15,15,3
+16,Pedestrian,Người áo trắng ở nền xa gần cột bên phải,0,16,1
+17,Van,Xe van xanh chạy ngược chiều,1,21,1
+18,Car,Xe con đỗ xa bên trái ở x khoảng 39.9 m (khuất frame 10–19; hiện lại frame 20–24 trong khúc D),1,24,1
+19,Pedestrian,Người đi bộ xuất hiện mới ở vỉa hè xa bên phải (x khoảng 50.2 m),15,23,3
+20,Pedestrian,Người đi bộ xa bên phải đi cạnh gid 19 (x khoảng 49 m y khoảng -5.5),17,24,4
+21,Pedestrian,Người đứng xa bên phải gần trạm xe buýt (x khoảng 52.3 m y khoảng -8.6),19,22,4
+22,Pedestrian,Người đứng cạnh gid 21 (x khoảng 52.2 m y khoảng -9.1),19,22,4
+23,Pedestrian,Người xa ở vỉa hè phải phía trong (x khoảng 48.9 m y khoảng -11),19,24,4
+24,Pedestrian,Người xa cạnh gid 23 chỉ thấy ở frame 24 (x khoảng 48.3 m y khoảng -11.2),24,24,4
+25,Pedestrian,Người đứng xa sát tường nhà bên trái chỉ thấy ở frame 24 (x khoảng 51.7 m y khoảng 10.3),24,24,4
