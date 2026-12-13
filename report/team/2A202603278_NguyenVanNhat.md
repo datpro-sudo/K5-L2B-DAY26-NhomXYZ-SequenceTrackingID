@@ -17,7 +17,7 @@ Phụ trách frame 4–9 trong cả hai phase và giữ sổ quyết định v�
 
 - **Hiệu chỉnh frame 0 và 12.** Đây là hai frame dùng để so số vật, lớp, kích thước và hướng. Sổ quyết định hiện chỉ lưu ca xe buýt ở khúc A, chưa có số liệu đối chiếu riêng cho hai frame hiệu chỉnh.
 - **Phase 1 (cuboid).** Tôi gán các cuboid dạng Shape cho frame 4–9. Bản gốc trước kiểm chéo có 92 cuboid. Bản làm việc sau khi nhóm thống nhất có 96 cuboid, trong đó 16 khối ở frame 4 và 14 khối ở frame 9.
-- **Kiểm chéo và sửa lỗi.** Tôi ghi quyết định xe buýt không gán lớp `Truck` và sửa lớp xe van xanh ở frame 9 từ `Car` sang `Van`. Bản Phase 1 đã chốt dùng nhãn `Van` cho xe này xuyên suốt frame 4–9. Ở Phase 2, biên bản ghi nhận `gid=18` lệch hướng 180° giữa khúc B và D, kèm chênh lệch chiều dài 3,40 m và 3,95 m. Mục này đang chờ xác nhận đầu xe và kích thước.
+- **Kiểm chéo và sửa lỗi.** Tôi ghi quyết định xe buýt không gán lớp `Truck` và sửa lớp xe van xanh ở frame 9 từ `Car` sang `Van`. Bản Phase 1 đã chốt dùng nhãn `Van` cho xe này xuyên suốt frame 4–9. Ở Phase 2, biên bản ghi nhận `gid=18` lệch hướng 180° giữa khúc B và D, kèm chênh lệch chiều dài 3,40 m và 3,95 m. Sau khi đối chiếu ảnh RGB frame 22–24 (thấy đèn hậu và biển số sau), D đã sửa frame 20–24 về hướng `+X` và kích thước 3,40 × 1,59 × 1,42 m khớp với khúc B.
 - **Phase 2 (tracking và `gid`).** Phần tracking có hỗ trợ AI để nối các cuboid Phase 1 trong CVAT, tạo 18 Track và giữ các `gid` từ 1 đến 18 của Đạt. Kiểm tra tự động frame 4 cho kết quả 0 sai khác với bản A. Ở frame 9, danh sách bàn giao cho Lộc gồm 14 `gid` đang hiện (`1–12`, `17`, `18`). ID mới tiếp theo là `19`.
 
 ## 4. Bằng chứng

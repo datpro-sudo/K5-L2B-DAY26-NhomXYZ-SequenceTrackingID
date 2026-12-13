@@ -24,4 +24,4 @@ Mỗi thành viên tạo báo cáo riêng theo mẫu [MSSV_HoTen.md](report/team
 - A · Đạt phụ trách frame 0–4, chuẩn bị fork, ghép hai phase và cấp `gid` 1–18. [Báo cáo cá nhân](report/team/2A202603289_NguyenTienDat.md)
 - B · Nhất phụ trách frame 4–9, giữ guideline, bàn giao ID tại frame 9 và ghi sai khác của `gid 18`. [Báo cáo cá nhân](report/team/2A202603278_NguyenVanNhat.md)
 - C · Lộc phụ trách frame 9–15, giữ sổ ID, kiểm chéo khúc D và bàn giao ID tại frame 15. [Báo cáo cá nhân](report/team/2A202603313_NguyenHuuLoc.md)
-- D · Thắng phụ trách frame 15–24, kiểm chéo khúc A, cấp `gid` 20–25 và kiểm tra lại hướng của `gid 18`. [Bản gốc Phase 1](nop_bai/p1/goc/4.json) · [Bản gốc Phase 2](nop_bai/p2/goc/4.json)
+- D · Thắng phụ trách frame 15–24, kiểm chéo khúc A, cấp `gid` 20–25 và kiểm tra lại hướng của `gid 18`. [Báo cáo cá nhân](report/team/2A202603292_LeMinhThang.md) · [Bản gốc Phase 1](nop_bai/p1/goc/4.json) · [Bản gốc Phase 2](nop_bai/p2/goc/4.json)
