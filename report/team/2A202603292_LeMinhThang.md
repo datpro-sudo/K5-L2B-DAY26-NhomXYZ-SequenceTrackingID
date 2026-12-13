@@ -32,7 +32,6 @@
 - Bản sau sửa: `nop_bai/p1/4.json`, `nop_bai/p2/4.json`
 - Ghi nhận khác: `KIEM_CHEO.md` (5 dòng D → A, 3 dòng C → D, 1 dòng B → D), `SO_ID.csv` (`gid` 20–25, cập nhật `frame_cuoi` các `gid` 2, 3, 6–10, 16–19), `report/team/group_report.md`
 
-**Sử dụng AI:** Theo cho phép của mentor và trưởng nhóm khi lớp gần hết giờ, tôi dùng trợ lý AI để đề xuất vị trí cuboid Phase 1 và cách gộp Track Phase 2 trong khúc 15–24 (tách cụm điểm LiDAR, đối chiếu ảnh camera), và hỗ trợ lệnh Git, kiểm tra số liệu, soạn báo cáo. Tôi đã kiểm tra lại từng frame trên CVAT (ba hình chiếu, ảnh `rgb`, **Color by → Instance**) và chịu trách nhiệm về kết quả. Các quyết định về lớp, hướng và `gid` được đối chiếu với guideline và thống nhất với nhóm qua `KIEM_CHEO.md`.
 
 ## 5. Tự đánh giá và bài học rút ra
 
